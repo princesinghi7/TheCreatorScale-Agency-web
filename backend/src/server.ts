@@ -1,0 +1,15 @@
+import express,{ErrorRequestHandler} from "express";
+import cors from "cors";
+import helmet from "helmet";
+import {env} from "./config/env";
+import {connectDb} from "./config/db";
+import inquiry from "./routes/inquiry";
+const app=express();
+app.set("trust proxy",env.proxy);
+app.use(helmet(),cors({origin:env.client}),express.json({limit:"20kb"}));
+app.get("/api/health",(_q,res)=>{res.json({ok:true})});
+app.use("/api/inquiry",inquiry);
+const onError:ErrorRequestHandler=(e,_q,res,_n)=>{console.error(e.message);res.status(e.status||500).json({message:"We couldn’t process that. Please try again."})};
+app.use(onError);
+app.listen(env.port,()=>console.log(`API on ${env.port}`));
+connectDb().then(()=>console.log("MongoDB connected")).catch(e=>console.error("MongoDB:",e.message));
