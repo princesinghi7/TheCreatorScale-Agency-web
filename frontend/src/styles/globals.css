@@ -1,10 +1,10 @@
 @import "tailwindcss";
-@theme{--color-paper:#fbfbf9;--color-navy:#101c4e;--color-cobalt:#2446c8;--color-violet:#7a3fe0;--font-display:"Bricolage Grotesque",sans-serif;--font-sans:"Instrument Sans",system-ui,sans-serif}
+@theme{--color-paper:#fbfbf9;--color-navy:#101c4e;--color-cobalt:#2446c8;--color-violet:#8b14e8;--font-display:"Bricolage Grotesque",sans-serif;--font-sans:"Instrument Sans",system-ui,sans-serif}
 body{background:var(--color-paper);color:#12131a;font-family:var(--font-sans)}
 h1,h2,h3{font-family:var(--font-display);color:var(--color-navy);letter-spacing:-.025em;line-height:1.05}
 h1{font-size:clamp(2.6rem,7vw,5.5rem);font-weight:800}h2{font-size:clamp(1.9rem,4vw,3rem);font-weight:700}h3{font-size:1.35rem;font-weight:700}
-.wrap{max-width:72rem;margin:auto;padding:0 1.25rem}
-.btn{display:inline-block;background:var(--color-cobalt);color:#fff;padding:.8rem 1.4rem;border-radius:4px;font-weight:600}
+.wrap{max-width:120rem;margin-inline:auto;padding-inline:clamp(1rem,2vw,2.5rem)}
+.btn{display:inline-block;background:var(--color-violet);color:#fff;padding:.8rem 1.4rem;border-radius:999px;font-weight:600}
 .alt{background:transparent;color:var(--color-navy);box-shadow:inset 0 0 0 1.5px var(--color-navy)}
 .field{width:100%;border:1px solid #c9ccda;border-radius:4px;padding:.7rem;background:#fff}
 .btn{transition:transform .15s}.btn:hover{transform:translateY(-2px)}

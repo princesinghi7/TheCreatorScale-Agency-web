@@ -10,3 +10,16 @@ export const services = [
 ["Digital Brand Growth","Campaign planning, positioning and audience engagement."]];
 export const steps = [["Understand","We learn the brand, audience and goals."],["Strategize","We build a content and marketing plan."],["Create & Collaborate","We make content and bring in suitable creators."],["Grow & Improve","We review performance and improve the next round."]];
 export const concepts = [["Café launch week","Campaigns","A seven-day opening story for a neighbourhood café."],["Skincare routine UGC","UGC","Creator-shot morning routines for a new product."],["Studio identity","Branding","A visual system for a fitness studio's feed."],["Festive carousel set","Social Media","Gift-guide carousels for a local retailer."],["Street-food Reels","Content Creation","Short vertical stories from the stall counter."]];
+// Add only real reviews. The section stays hidden while this list is empty.
+// Example: {name:"Person name", role:"Owner, JP Pause Cafe", text:"Their exact words"}
+export const reviews:{name:string;role:string;text:string}[] = [];
+export const details=[
+["Content planning and calendars","Post and carousel design","Account management"],
+["Product videos","User-generated content","Creator-led campaigns"],
+["Creator discovery","Outreach","Campaign coordination"],
+["Brand and creator matching","Promotional campaigns","Collaboration management"],
+["Audience and goal review","Content themes","Publishing plan"],
+["Campaign concept","Posts, Reels and creator roles","Review after launch"],
+["Reels and short videos","Creative graphics","Promotional content"],
+["Campaign planning","Brand positioning","Audience engagement strategy"]];
+export const slug=(s:string)=>s.toLowerCase().replace(/[^a-z0-9]+/g,"-");
