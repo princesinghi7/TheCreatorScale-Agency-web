@@ -12,6 +12,11 @@ Site: http://localhost:3000, API: http://localhost:5000/api/health
 ## Database
 Local MongoDB, or an Atlas free cluster URI in MONGODB_URI.
 
+## Project features
+- Responsive Next.js agency site with branded pages for services, portfolio, and contact.
+- Express API with inquiry validation, rate limiting, and email delivery.
+- SEO metadata plus generated `robots.txt` and `sitemap.xml` routes.
+
 ## Gmail App Password
 Turn on 2-Step Verification for thecreatorscale@gmail.com, then create a password at
 https://myaccount.google.com/apppasswords and put it in backend/.env only. Never commit it.
