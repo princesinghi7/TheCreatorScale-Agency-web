@@ -1,1 +1,10 @@
-export default ()=>({rules:{userAgent:"*",allow:"/"},sitemap:(process.env.NEXT_PUBLIC_SITE_URL||"http://localhost:3000")+"/sitemap.xml"});
+import type { MetadataRoute } from "next";
+import { siteUrl } from "@/utils/siteUrl";
+
+export default function robots(): MetadataRoute.Robots {
+  return {
+    rules: { userAgent: "*", allow: "/" },
+    sitemap: `${siteUrl}/sitemap.xml`,
+    host: siteUrl,
+  };
+}
